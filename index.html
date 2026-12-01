@@ -17,10 +17,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,800;0,900;1,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=18">
-  <link rel="stylesheet" href="assets/home.css?v=18">
+  <link rel="stylesheet" href="assets/style.css?v=20">
+  <link rel="stylesheet" href="assets/home.css?v=20">
 </head>
 <body class="is-home">
+  <script>try { if (sessionStorage.getItem('splash')) document.documentElement.classList.add('no-splash'); sessionStorage.setItem('splash', '1'); } catch (e) {}</script>
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-logo">
+      <img class="splash-3d" src="assets/3d/blob.webp" alt="">
+      <span class="splash-word"><span>hoa</span> <span>ngọc</span></span>
+      <span class="splash-sub">graphic designer · portfolio</span>
+    </div>
+  </div>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
   <!-- ===== NAV: floating pill bar ===== -->
@@ -57,10 +65,7 @@
       <h1 class="h-name" id="hero-name">Hoàng Hoa<br>Ngọc</h1>
 
       <div class="h-cards" aria-hidden="true">
-        <figure class="h-card c-1" data-depth="12"><img src="Graphic/photo_2026-06-25_16-23-12.jpg" alt=""><span class="chip-y" data-i18n="home.chip1">Interactive ad</span></figure>
         <figure class="h-card c-2" data-depth="-10"><img src="about%20me/IMG_0979.JPG" alt=""><span class="chip-y" data-i18n="home.chip2">Hanoi · 5+ years</span></figure>
-        <figure class="h-card c-3" data-depth="16"><img src="assets/mockups/lixi-2025-cards.jpg" alt=""><span class="chip-y" data-i18n="home.chip3">Packaging</span></figure>
-        <figure class="h-card c-4" data-depth="-16"><img src="Graphic/818206114_1712093213641779_1413620957470381591_n.jpg" alt=""><span class="chip-y" data-i18n="home.chip4">Key visual</span></figure>
       </div>
 
       <div class="h-ctas">
@@ -69,15 +74,23 @@
       </div>
     </section>
 
+    <!-- ===== IN NUMBERS: years, projects, brands ===== -->
+    <section class="h-nums" id="numbers" aria-labelledby="nums-title">
+      <h2 class="sr-only" id="nums-title" data-i18n="home.numsTitle">In numbers</h2>
+      <div class="num-row">
+        <div class="num n-1 reveal"><img class="num-3d" src="assets/3d/star.webp" alt="" aria-hidden="true"><b>5+</b><span data-i18n="home.n1">years of brand, campaign &amp; motion design</span></div>
+        <div class="num n-2 reveal"><img class="num-3d" src="assets/3d/cursor.webp" alt="" aria-hidden="true"><b>100+</b><span data-i18n="home.n2">ad projects delivered for advertisers</span></div>
+        <div class="num n-3 reveal"><img class="num-3d" src="assets/3d/heart.webp" alt="" aria-hidden="true"><b>25+</b><span data-i18n="home.n3">brands, from FMCG and banking to real estate</span></div>
+      </div>
+      <ul class="brand-cloud reveal" aria-label="Brands">
+        <li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Geely</li><li>Vietravel</li><li>Vietnam Airlines</li><li>Acecook</li><li>NAPAS</li><li>Omnicom Media Group</li><li>NTT e-Asia</li><li>OMO</li>
+      </ul>
+    </section>
+
     <!-- ===== ABOUT: one statement that lights up word by word ===== -->
     <section class="h-about" id="about-me" aria-labelledby="about-title">
       <p class="h-eyebrow" id="about-title" data-i18n="home.aboutEyebrow">So, who’s Ngọc?</p>
       <p class="h-statement" id="h-statement" data-i18n="home.statement">Hi, I’m Ngọc <span class="ava"><img src="about%20me/IMG_0979.JPG" alt=""></span> a graphic designer who takes one idea from brief to every touchpoint: key visuals, interactive ads, motion, events and packaging for 25+ brands, from Coca-Cola, Samsung and Grab to Garnier.</p>
-      <ul class="h-stats">
-        <li class="reveal"><b>5+</b><span data-i18n="stats.years">years in brand, campaign and motion design</span></li>
-        <li class="reveal"><b>100+</b><span data-i18n="stats.ads">ads animated and adapted for major advertisers</span></li>
-        <li class="reveal"><b>25+</b><span data-i18n="stats.brands2">brands, from FMCG and banking to real estate and auto</span></li>
-      </ul>
     </section>
 
     <!-- ===== CLIP: intro film in a big rounded panel ===== -->
@@ -94,10 +107,6 @@
       </div>
     </section>
 
-    <!-- Brand ribbon -->
-    <div class="ribbon" role="img" aria-label="Brands I’ve designed for: Coca-Cola, Samsung, Grab, Garnier, Suntory TEA+, Vinhomes, CGV, Sacombank, Philips, Sprite, Yamaha, Vietnam Airlines">
-      <ul class="ribbon-track" aria-hidden="true"><li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Vietnam Airlines</li><li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Vietnam Airlines</li></ul>
-    </div>
 
     <!-- ===== CATEGORIES: a big list, the row in focus lights up with its 3D icon and samples ===== -->
     <section class="h-cats" id="categories-home" aria-labelledby="cats-title">
@@ -109,28 +118,23 @@
         <li class="hc" data-cat="Creative interactive ads"><a href="library.html#cat-creative-interactive-ads">
           <span class="hc-no">01</span><img class="hc-ic" src="assets/3d/cursor.webp" alt="" aria-hidden="true">
           <span class="hc-name" data-i18n="hc.ads">Creative interactive ads</span><sup class="hc-count"></sup>
-          <span class="hc-desc" data-i18n="hc.adsD">Playable ads and mini-games at the Wi-Fi login</span>
-          <span class="hc-peek" aria-hidden="true"><img src="Graphic/photo_2026-06-25_16-23-12.jpg" alt="" loading="lazy"><img src="Graphic/1_start.png" alt="" loading="lazy"><img src="Graphic/cathang4.png" alt="" loading="lazy"></span></a></li>
+          <span class="hc-desc" data-i18n="hc.adsD">Playable ads and mini-games at the Wi-Fi login</span></a></li>
         <li class="hc" data-cat="Motion"><a href="library.html#cat-motion">
           <span class="hc-no">02</span><img class="hc-ic" src="assets/3d/play.webp" alt="" aria-hidden="true">
           <span class="hc-name" data-i18n="hc.motion">Motion</span><sup class="hc-count"></sup>
-          <span class="hc-desc" data-i18n="hc.motionD">Ad spots, social cuts and event films</span>
-          <span class="hc-peek" aria-hidden="true"><img src="assets/posters/Coke_B%C3%A0n%20%C4%83n%20v%C6%B0%E1%BB%A3t%20th%E1%BB%9Di%20gian.jpg" alt="" loading="lazy"><img src="assets/posters/Samsung_Galaxy%20Fold%205.jpg" alt="" loading="lazy"><img src="assets/posters/Sprite.jpg" alt="" loading="lazy"></span></a></li>
+          <span class="hc-desc" data-i18n="hc.motionD">Ad spots, social cuts and event films</span></a></li>
         <li class="hc" data-cat="Event assets"><a href="library.html#cat-event-assets">
           <span class="hc-no">03</span><img class="hc-ic" src="assets/3d/star.webp" alt="" aria-hidden="true">
           <span class="hc-name" data-i18n="hc.event">Event assets</span><sup class="hc-count"></sup>
-          <span class="hc-desc" data-i18n="hc.eventD">Booths, backdrops, standees and invitations</span>
-          <span class="hc-peek" aria-hidden="true"><img src="assets/mockups/booth-3d-1.jpg" alt="" loading="lazy"><img src="assets/mockups/standees.jpg" alt="" loading="lazy"><img src="assets/mockups/brochure.jpg" alt="" loading="lazy"></span></a></li>
+          <span class="hc-desc" data-i18n="hc.eventD">Booths, backdrops, standees and invitations</span></a></li>
         <li class="hc" data-cat="Corporate packaging"><a href="library.html#cat-corporate-packaging">
           <span class="hc-no">04</span><img class="hc-ic" src="assets/3d/gift.webp" alt="" aria-hidden="true">
           <span class="hc-name" data-i18n="hc.pack">Corporate packaging</span><sup class="hc-count"></sup>
-          <span class="hc-desc" data-i18n="hc.packD">Tết gift sets, lì xì and greeting cards</span>
-          <span class="hc-peek" aria-hidden="true"><img src="assets/mockups/gift-box.jpg" alt="" loading="lazy"><img src="assets/mockups/lixi-2025-envelopes.jpg" alt="" loading="lazy"><img src="assets/mockups/tet-2023-cards.jpg" alt="" loading="lazy"></span></a></li>
+          <span class="hc-desc" data-i18n="hc.packD">Tết gift sets, lì xì and greeting cards</span></a></li>
         <li class="hc" data-cat="Social"><a href="library.html#cat-social">
           <span class="hc-no">05</span><img class="hc-ic" src="assets/3d/heart.webp" alt="" aria-hidden="true">
           <span class="hc-name" data-i18n="hc.social">Social</span><sup class="hc-count"></sup>
-          <span class="hc-desc" data-i18n="hc.socialD">Launch series and campaign posts</span>
-          <span class="hc-peek" aria-hidden="true"><img src="Graphic/624567569_1195473722748452_3918337182072498481_n.jpg" alt="" loading="lazy"><img src="Graphic/746842846_1650377743146660_5337563567392814928_n.jpg" alt="" loading="lazy"><img src="Graphic/777327862_1680666336784467_8691854386663964621_n.jpg" alt="" loading="lazy"></span></a></li>
+          <span class="hc-desc" data-i18n="hc.socialD">Launch series and campaign posts</span></a></li>
       </ol>
       <a class="hc-projects reveal" href="projects.html">
         <span class="hc-p-label" data-i18n="home.projLabel">Featured projects</span>
@@ -185,11 +189,11 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </dialog>
 
-  <script src="assets/files.js?v=18"></script>
-  <script src="assets/mockups.js?v=18"></script>
-  <script src="assets/i18n.js?v=18"></script>
-  <script src="assets/content.js?v=18"></script>
-  <script src="assets/main.js?v=18"></script>
-  <script src="assets/home.js?v=18"></script>
+  <script src="assets/files.js?v=20"></script>
+  <script src="assets/mockups.js?v=20"></script>
+  <script src="assets/i18n.js?v=20"></script>
+  <script src="assets/content.js?v=20"></script>
+  <script src="assets/main.js?v=20"></script>
+  <script src="assets/home.js?v=20"></script>
 </body>
 </html>

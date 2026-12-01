@@ -53,6 +53,24 @@
     const n = (window.LIB_COUNTS || {})[li.dataset.cat] || (FILES[li.dataset.cat] || []).length;
     if (c && n) c.textContent = String(n).padStart(2, '0');
   });
+  // A strip of real pieces per row, rendered twice for a seamless loop; images load the first time the row lights up
+  const MOCK = window.MOCKUPS || {};
+  const isVid = (p) => /\.(mp4|webm|mov)$/i.test(p);
+  const poster = (p) => 'assets/posters/' + p.split('/').pop().replace(/\.[^.]+$/, '') + '.jpg';
+  rows.forEach((li) => {
+    const files = (FILES[li.dataset.cat] || []).filter((f) => !/gieoque/i.test(f));
+    const srcs = [];
+    files.forEach((f) => {
+      const m = MOCK[f] || MOCK[f.normalize('NFC')];
+      const src = isVid(f) ? poster(f) : (m && m[0]) || f;
+      if (!srcs.includes(src)) srcs.push(src);
+    });
+    const pick = srcs.slice(0, 12);
+    if (!pick.length) return;
+    const imgs = (dup) => pick.map((p) => `<img data-src="${encodeURI(p.normalize('NFC'))}" alt=""${dup ? ' aria-hidden="true"' : ''} decoding="async">`).join('');
+    li.querySelector('a').insertAdjacentHTML('afterbegin', `<span class="hc-run" aria-hidden="true"><span class="hc-track">${imgs(false)}${imgs(true)}</span></span>`);
+  });
+  const loadRow = (li) => li.querySelectorAll('.hc-track img[data-src]').forEach((im) => { im.src = im.dataset.src; im.removeAttribute('data-src'); });
   let hoverRow = null;
   function focusRows() {
     if (!rows.length) return;
@@ -65,6 +83,7 @@
     });
     const on = hoverRow || best;
     rows.forEach((li) => li.classList.toggle('is-on', li === on));
+    if (on) loadRow(on);
   }
   rows.forEach((li) => {
     li.addEventListener('mouseenter', () => { hoverRow = li; focusRows(); });
@@ -112,6 +131,10 @@
 
   /* ---------- Language changes rebuild the statement and the rotating word ---------- */
   document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setTimeout(() => { split(); setWord(); }, 0)));
+
+  /* ---------- Splash: take it out of the page once it has slid away ---------- */
+  const splash = document.getElementById('splash');
+  if (splash) setTimeout(() => splash.remove(), document.documentElement.classList.contains('no-splash') ? 0 : 2100);
 
   split();
   onScroll();

@@ -17,9 +17,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,800;0,900;1,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=18">
+  <link rel="stylesheet" href="assets/style.css?v=20">
+  <link rel="stylesheet" href="assets/home.css?v=20">
+  <link rel="stylesheet" href="assets/pages.css?v=20">
 </head>
-<body>
+<body class="v3">
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
   <!-- ===== NAV: floating pill bar ===== -->
@@ -44,12 +46,19 @@
 
   <main id="main" class="page-projects">
     <!-- ===== SELECTED WORK ===== -->
-    <section class="cases" id="cases" aria-labelledby="cases-title">
-      <header class="sec-head">
-        <h2 class="display" id="cases-title"><span data-i18n="cases.title">Featured projects</span><sup id="cases-count"></sup></h2>
-        <p class="lead" data-i18n="cases.lead">Creative game ads for advertisers first, then brand and campaign systems. Each one in brief: the challenge, then my approach.</p>
-      </header>
+    <!-- ===== HERO: dark band, giant title, project index as pills ===== -->
+    <section class="p-hero" aria-labelledby="cases-title">
+      <div class="h-rings" aria-hidden="true"></div>
+      <img class="o3d p-o1" src="assets/3d/cursor.webp" alt="" aria-hidden="true">
+      <img class="o3d p-o2" src="assets/3d/gift.webp" alt="" aria-hidden="true">
+      <img class="o3d p-o3" src="assets/3d/knot.webp" alt="" aria-hidden="true">
+      <p class="h-eyebrow" data-i18n="p.eyebrow">Featured projects</p>
+      <h1 class="p-title" id="cases-title"><span data-i18n="p.title">From brief to every touchpoint</span><sup id="cases-count"></sup></h1>
+      <p class="p-lead" data-i18n="p.lead">Creative game ads for advertisers first, then brand and campaign systems. Each one in brief: the challenge, then my approach.</p>
       <nav class="case-index" id="case-index" aria-label="Projects on this page"></nav>
+    </section>
+
+    <section class="cases" id="cases" aria-label="Projects">
       <div class="case-list" id="case-list"></div>
       <div class="cases-more">
         <a class="btn btn-ink" href="library.html" data-i18n="work.more">See the full Library</a>
@@ -59,6 +68,7 @@
     <!-- ===== EXPERIENCE: proof behind the work, after the work ===== -->
     <section class="about experience" id="experience" aria-labelledby="exp-sec-title">
       <header class="sec-head">
+        <p class="h-eyebrow dark" data-i18n="p.expEyebrow">Experience</p>
         <h2 class="display" id="exp-sec-title"><span data-i18n="exp.title">Experience</span></h2>
         <p class="lead" data-i18n="exp.secLead">5+ years in campaign and social design, the last 2+ at senior-level scope: leading visual direction, mentoring designers and running AI-powered production.</p>
       </header>
@@ -191,10 +201,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </dialog>
 
-  <script src="assets/files.js?v=18"></script>
-  <script src="assets/mockups.js?v=18"></script>
-  <script src="assets/i18n.js?v=18"></script>
-  <script src="assets/content.js?v=18"></script>
-  <script src="assets/main.js?v=18"></script>
+  <script src="assets/files.js?v=20"></script>
+  <script src="assets/mockups.js?v=20"></script>
+  <script src="assets/i18n.js?v=20"></script>
+  <script src="assets/content.js?v=20"></script>
+  <script src="assets/main.js?v=20"></script>
 </body>
 </html>

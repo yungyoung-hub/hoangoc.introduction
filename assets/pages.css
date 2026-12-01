@@ -1,0 +1,105 @@
+/* =========================================================
+   v3 inner pages (Projects, Library) — same language as the home page:
+   charcoal hero band, cream paper, heavy wide type, pastel blocks, soft 3D objects
+   ========================================================= */
+body.v3 {
+  --blush: #EFEDE8; --paper: #FFFFFF; --pink: #FFB3C1; --yellow: #FFD15C; --lilac: #C9C3FF; --red: #161515;
+  --line: rgba(22, 21, 21, .14); --muted: #5E5A55; --grey: #B9B5AE;
+  --bd: 1px solid rgba(22, 21, 21, .16); --shadow: 0 24px 44px -24px rgba(0, 0, 0, .35); --lift: translateY(-3px);
+  --r-panel: 22px; --r-card: 14px; --r-chip: 999px;
+  --heavy: 'Archivo', 'Inter Tight', Arial, sans-serif;
+  background: var(--blush); color: var(--ink2);
+}
+body.v3 .nav { position: fixed; left: 0; right: 0; }
+
+/* Headings: wide heavy sans in sentence case instead of condensed caps */
+body.v3 :is(.display, .case-title, .cs-group-title, .cat-title, .cat-list a, .job-co, .ps-title, .lp-title, .feature-title, .games-eyebrow) {
+  font-family: var(--heavy); font-stretch: 100%; text-transform: none; letter-spacing: -.035em;
+}
+body.v3 .display { font-weight: 800; font-size: clamp(44px, 6.4vw, 96px); line-height: 1.06; }
+body.v3 .case-title { font-weight: 800; font-size: clamp(28px, 2.8vw, 42px); line-height: 1.1; }
+body.v3 .job-co { font-weight: 800; }
+body.v3 :is(.btn, .mr-btn) { border-radius: 8px; text-transform: none; font-family: var(--font); font-size: 14px; font-weight: 600; letter-spacing: 0; border: 1px solid var(--ink2); }
+body.v3 :is(.btn-ink, .mr-btn) { background: var(--ink2); color: var(--cream); }
+body.v3 :is(.btn-ink, .mr-btn):hover { background: var(--lav); color: var(--ink2); border-color: var(--ink2); }
+body.v3 :is(.btn-outline, .btn-line) { background: var(--paper); color: var(--ink2); }
+body.v3 :is(.btn-outline, .btn-line):hover { background: var(--rose); color: var(--ink2); }
+body.v3 .chip, body.v3 .case-tags li, body.v3 .chips li { border-radius: 999px; }
+
+/* ---------- Projects hero ---------- */
+.p-hero {
+  position: relative; overflow: hidden; isolation: isolate; background: var(--ink2); color: var(--cream);
+  padding: clamp(120px, 12vw, 170px) var(--gut) clamp(56px, 7vw, 96px); display: grid; justify-items: center; gap: 18px; text-align: center;
+}
+.p-title {
+  font-family: var(--heavy); font-weight: 900; font-stretch: 112%; letter-spacing: -.05em; line-height: 1.02;
+  font-size: clamp(46px, 8vw, 132px); max-width: 13ch; padding-top: .08em;
+}
+.p-title sup { font-family: var(--mono); font-size: .16em; font-weight: 700; letter-spacing: 0; vertical-align: super; margin-left: .3em; color: var(--rose); }
+.p-lead { max-width: 52ch; font-size: clamp(15px, 1.3vw, 18px); line-height: 1.5; color: rgba(239, 237, 232, .66); }
+.p-o1 { width: clamp(70px, 8vw, 130px); left: 8%; top: 22%; animation: bob 6s ease-in-out infinite; }
+.p-o2 { width: clamp(80px, 9vw, 150px); right: 7%; top: 30%; animation: bob 7s ease-in-out -2s infinite; }
+.p-o3 { width: clamp(60px, 6vw, 100px); left: 18%; bottom: 10%; animation: bob 5.5s ease-in-out -1s infinite; }
+@media (max-width: 760px) { .p-o1 { left: -4%; top: 12%; } .p-o2 { right: -6%; top: auto; bottom: 4%; } .p-o3 { display: none; } }
+
+/* Project index: pills on the dark band */
+.p-hero .case-index { width: min(1100px, 100%); margin-top: 14px; padding: 0; text-align: left; }
+.p-hero .ci-row { border-top: 1px solid rgba(239, 237, 232, .14); }
+.p-hero .ci-group { color: rgba(239, 237, 232, .55); }
+.p-hero .ci-list a {
+  background: transparent; color: var(--cream); border: 1px solid rgba(239, 237, 232, .3); border-radius: 999px;
+}
+.p-hero .ci-list a:hover { background: var(--cream); color: var(--ink2); transform: none; box-shadow: none; }
+.p-hero .ci-list a:hover .ci-no { color: var(--ink2); }
+.p-hero .ci-no { color: var(--rose); }
+.p-hero .ci-year { color: rgba(239, 237, 232, .5); }
+
+/* ---------- Case list on cream ---------- */
+body.v3 .cases { background: var(--blush); border-top: 0; padding-top: clamp(40px, 6vw, 80px); }
+body.v3 .cs-group-title { background: var(--ink2); color: var(--cream); border: 0; box-shadow: none; border-radius: 999px; padding: .18em .6em .08em; font-weight: 800; }
+body.v3 .cs-group[data-group="branding"] .cs-group-title { background: var(--lav); color: var(--ink2); }
+body.v3 .cs { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-panel); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .35); }
+body.v3 :is(.cs-step-no, .ci-no, .lp-no, .ps-gtitle sup) { color: #E8314F; }
+body.v3 .cs-facts li { border: 0; border-radius: var(--r-card); }
+body.v3 .cs-facts li:nth-child(1) { background: var(--rose); }
+body.v3 .cs-facts li:nth-child(2) { background: var(--lav); }
+body.v3 .cs-facts li:nth-child(3) { background: var(--butter); }
+body.v3 .cs-facts li, body.v3 .cs-facts li :is(span, b) { color: var(--ink2); }
+body.v3 :is(.cs-visual.board, .cs-visual.series, .cs-visual.artboard, .cs-visual.showcase, .cs-cover, .cs-games, .cs-block) { border: 0; border-radius: var(--r-card); }
+body.v3 .cs-games { background: var(--lav); }
+body.v3 .cs-post { border-radius: var(--r-card); }
+body.v3 .cs-post:hover { background: var(--butter); }
+body.v3 .cases-more { padding-bottom: clamp(60px, 8vw, 110px); }
+
+/* ---------- Experience on cream, jobs as white cards ---------- */
+body.v3 .experience { background: var(--blush); border-top: 1px solid var(--line); }
+body.v3 .experience .sec-head { display: grid; grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 10px; }
+body.v3 .job { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-panel); }
+body.v3 .job-toggle { background: var(--ink2); }
+body.v3 .job-sumrow:hover .job-toggle { background: var(--lav); }
+body.v3 .job-sumrow:hover .job-toggle::before, body.v3 .job-sumrow:hover .job-toggle::after { background: var(--ink2); }
+body.v3 .scope-label { color: var(--ink2); border-bottom: 1px solid var(--line); }
+body.v3 .sow li::before {
+  border: 0;
+  background: var(--lav) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.4l3 3 6-6.4' fill='none' stroke='%23161515' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+body.v3 .exp-grid .card:nth-child(1) { background: var(--rose); }
+body.v3 .exp-grid .card:nth-child(2) { background: var(--lav); }
+body.v3 .card { border: 1px solid var(--line); }
+
+/* ---------- Library: dark title band, then cream ---------- */
+body.v3 .work > .sec-head {
+  background: var(--ink2); color: var(--cream); margin: 0 0 clamp(32px, 4vw, 56px); padding: clamp(120px, 12vw, 170px) var(--gut) clamp(48px, 6vw, 80px);
+}
+body.v3 .work > .sec-head .lead { color: rgba(239, 237, 232, .66); }
+body.v3 .work > .sec-head sup { color: var(--rose); }
+body.v3 .work { background: var(--blush); }
+body.v3 .lp-list a { border: 1px solid var(--line); border-radius: var(--r-card); }
+body.v3 .lp-list a.is-active { background: var(--lav); border-color: var(--ink2); }
+body.v3 .psheet, body.v3 .feature, body.v3 .tile { border: 1px solid var(--line); }
+body.v3 .cat-list a:hover, body.v3 .cat-list a.is-active { color: var(--ink2); }
+body.v3 .grid-wrap.is-collapsed::after { background: linear-gradient(rgba(239, 237, 232, 0), var(--blush)); }
+
+/* Footer */
+body.v3 .footer { background: var(--blush); color: var(--ink2); border-top: 1px solid var(--line); }
+@media (max-width: 760px) { .p-o1 { width: 56px; left: 2%; top: 9%; } }

@@ -579,3 +579,13 @@ Object.assign(window.I18N_VI, {
   'home.projLabel': 'Dự án nổi bật',
   'home.projText': '10 case study: brief, ý tưởng và mọi ấn phẩm sinh ra từ ý tưởng đó.',
 });
+Object.assign(window.I18N_VI, {
+  'home.numsTitle': 'Những con số',
+  'home.n1': 'năm thiết kế thương hiệu, chiến dịch &amp; motion',
+  'home.n2': 'dự án quảng cáo đã thực hiện cho các nhà quảng cáo',
+  'home.n3': 'thương hiệu, từ FMCG, ngân hàng đến bất động sản',
+  'p.eyebrow': 'Dự án nổi bật',
+  'p.title': 'Từ brief đến mọi điểm chạm',
+  'p.lead': 'Quảng cáo game sáng tạo cho nhà quảng cáo trước, sau đó là hệ thống thương hiệu và chiến dịch. Mỗi dự án tóm gọn: bài toán, rồi cách tôi giải quyết.',
+  'p.expEyebrow': 'Kinh nghiệm',
+});
