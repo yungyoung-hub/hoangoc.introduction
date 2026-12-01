@@ -1434,3 +1434,45 @@ body { background: var(--blush); }
 .grid-wrap.is-collapsed::after { background: linear-gradient(rgba(253, 239, 240, 0), var(--blush)); }
 .lb-btn:hover { background: var(--red); color: #fff; }
 .reel-item:hover .rp-phone, .pr-item:hover .rp-phone { background: var(--red); }
+
+/* =========================================================
+   v17 — floating pill nav (all pages), like a row of labelled blocks
+   ========================================================= */
+:root { --ink2: #161515; --cream: #EFEDE8; --rose: #FFB3C1; --lav: #C9C3FF; --butter: #FFD15C; --sage: #A8D8B9; }
+.nav {
+  position: sticky; top: 0; z-index: 60; height: auto;
+  display: flex; justify-content: center; align-items: stretch; gap: 6px;
+  padding: 12px var(--gut) 0; background: transparent; border: 0;
+  backdrop-filter: none; -webkit-backdrop-filter: none; pointer-events: none;
+}
+.nav > *, .nav-right > * { pointer-events: auto; }
+.nav .brand, .nav nav, .nav-right .lang, .nav-cv, .nav-cta {
+  height: 44px; display: flex; align-items: center; border: 1px solid var(--ink2); border-radius: 6px;
+  background: var(--cream); color: var(--ink2); box-shadow: none;
+}
+.nav .brand { padding: 0 14px; font-size: 18px; letter-spacing: -.04em; }
+.nav nav { padding: 0 6px; }
+.nav ul { gap: 2px; }
+.nav ul a { font-family: var(--font); font-size: 13px; font-weight: 600; text-transform: none; letter-spacing: 0; padding: 7px 12px; border-radius: 4px; color: var(--ink2); }
+.nav ul a:hover { background: #fff; color: var(--ink2); }
+.nav ul a[aria-current="page"] { background: var(--ink2); color: var(--cream); }
+.nav-right { gap: 6px; height: auto; align-items: stretch; }
+.nav-right .lang { margin: 0; padding: 0 4px; gap: 2px; overflow: visible; }
+.nav-right .lang button { font-family: var(--font); font-weight: 600; font-size: 12px; padding: 6px 8px; border-radius: 4px; }
+.nav-right .lang button[aria-pressed="true"] { background: var(--ink2); color: var(--cream); }
+.nav-cv, .nav-cta { border-left: 1px solid var(--ink2); padding: 0 16px; font-family: var(--font); font-size: 13px; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.nav-cv { background: var(--rose); color: var(--ink2); }
+.nav-cv:hover { background: #fff; }
+.nav-cta { background: var(--lav); color: var(--ink2); }
+.nav-cta:hover { background: #fff; color: var(--ink2); }
+@media (max-width: 760px) {
+  .nav { gap: 4px; padding-top: 10px; }
+  .nav .brand, .nav nav, .nav-right .lang, .nav-cv, .nav-cta { height: 40px; }
+  .nav .brand { padding: 0 9px; font-size: 15px; }
+  .nav ul li:nth-child(3), .nav-cv { display: none; }
+  .nav ul a { padding: 6px 7px; font-size: 12px; }
+  .nav-right { gap: 4px; }
+  .nav-cta { padding: 0 10px; font-size: 12px; }
+  .nav-cta::after { content: none; }
+}
+@media (max-width: 360px) { .nav ul a { padding: 6px 5px; } }

@@ -11,25 +11,26 @@
   <meta property="og:url" content="https://hoangoc-portfolio.netlify.app/">
   <meta property="og:image" content="https://hoangoc-portfolio.netlify.app/assets/mockups/lixi-2025-envelopes.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#FDEFF0">
+  <meta name="theme-color" content="#161515">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC9CE'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial' font-weight='900' font-size='30' fill='%23000'%3E[N]%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,800;0,900;1,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=16">
+  <link rel="stylesheet" href="assets/style.css?v=18">
+  <link rel="stylesheet" href="assets/home.css?v=18">
 </head>
-<body>
-  <a class="skip" href="#cases" data-i18n="skip">Skip to work</a>
+<body class="is-home">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <!-- ===== NAV ===== -->
+  <!-- ===== NAV: floating pill bar ===== -->
   <header class="nav" id="top">
-    <a class="brand" href="index.html#top" aria-label="Hoàng Hoa Ngọc, home">[N]</a>
+    <a class="brand" href="index.html" aria-label="Hoàng Hoa Ngọc, home">[N]</a>
     <nav aria-label="Primary">
       <ul>
-        <li><a href="index.html#cases" data-i18n="nav.cases">Featured projects</a></li>
-        <li><a href="index.html#experience" data-i18n="nav.exp">Experience</a></li>
-        <li><a href="library.html" data-i18n="nav.workspace" data-nav="workspace">Library</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="library.html" data-i18n="nav.workspace">Library</a></li>
+        <li><a href="projects.html#experience" data-i18n="nav.exp">Experience</a></li>
       </ul>
     </nav>
     <div class="nav-right">
@@ -42,198 +43,126 @@
     </div>
   </header>
 
-  <main>
-    <!-- ===== HERO: bracket wordmark on a crosshair grid ===== -->
-    <section class="hero" id="hero" aria-labelledby="hero-name">
-      <h1 class="hero-name" id="hero-name" aria-label="Hoàng Hoa Ngọc">
-        <span class="name-inner" aria-hidden="true"><span class="br">[</span><span class="nm">Hoàng Hoa Ngọc</span><span class="br">]</span></span>
-      </h1>
+  <main id="main" class="home">
+    <!-- ===== HERO: dark stage, giant name, floating 3D objects and work cards ===== -->
+    <section class="h-hero" id="hero" aria-labelledby="hero-name">
+      <div class="h-rings" aria-hidden="true"></div>
+      <img class="o3d o-blob" src="assets/3d/blob.webp" alt="" aria-hidden="true" data-depth="18">
+      <img class="o3d o-knot" src="assets/3d/knot.webp" alt="" aria-hidden="true" data-depth="-14">
+      <img class="o3d o-pill" src="assets/3d/pill.webp" alt="" aria-hidden="true" data-depth="10">
+      <img class="o3d o-star" src="assets/3d/star.webp" alt="" aria-hidden="true" data-depth="-22">
 
-      <div class="hero-stage">
-        <span class="hl hl-1" aria-hidden="true"></span><span class="hl hl-2" aria-hidden="true"></span>
-        <span class="vl vl-1" aria-hidden="true"></span><span class="vl vl-2" aria-hidden="true"></span>
-        <ul class="marks">
-          <li class="mk mk-tl" data-i18n="mk.role">Graphic designer<br>brand &amp; campaign</li>
-          <li class="mk mk-tr" data-i18n="mk.city">Hanoi, Vietnam<br>open to senior roles</li>
-          <li class="mk mk-bl" data-i18n="mk.scope">Key visuals, packaging,<br>events &amp; motion</li>
-          <li class="mk mk-br" data-i18n="mk.since">5+ years<br>25+ brands</li>
-        </ul>
-        <figure class="hero-photo">
-          <img src="about%20me/IMG_0979.JPG" alt="Portrait of Hoàng Hoa Ngọc in a black leather jacket, standing in front of a passing red bus" width="2048" height="1369" fetchpriority="high">
-        </figure>
+      <p class="h-kicker"><span data-i18n="home.kicker">Senior Graphic Designer for</span>
+        <span class="h-rot"><span class="h-rot-w" id="h-rot">campaigns</span></span></p>
+      <h1 class="h-name" id="hero-name">Hoàng Hoa<br>Ngọc</h1>
+
+      <div class="h-cards" aria-hidden="true">
+        <figure class="h-card c-1" data-depth="12"><img src="Graphic/photo_2026-06-25_16-23-12.jpg" alt=""><span class="chip-y" data-i18n="home.chip1">Interactive ad</span></figure>
+        <figure class="h-card c-2" data-depth="-10"><img src="about%20me/IMG_0979.JPG" alt=""><span class="chip-y" data-i18n="home.chip2">Hanoi · 5+ years</span></figure>
+        <figure class="h-card c-3" data-depth="16"><img src="assets/mockups/lixi-2025-cards.jpg" alt=""><span class="chip-y" data-i18n="home.chip3">Packaging</span></figure>
+        <figure class="h-card c-4" data-depth="-16"><img src="Graphic/818206114_1712093213641779_1413620957470381591_n.jpg" alt=""><span class="chip-y" data-i18n="home.chip4">Key visual</span></figure>
       </div>
 
-      <a class="hero-tab" href="#about-me" data-i18n="hero.tab">In<br>brief</a>
+      <div class="h-ctas">
+        <a class="pill pill-lilac" href="projects.html" data-i18n="home.ctaWork">See projects</a>
+        <a class="pill pill-rose" href="assets/cv/Hoang-Hoa-Ngoc-CV.pdf" download data-i18n="home.ctaCv">Download CV</a>
+      </div>
     </section>
 
-    <!-- ===== IN BRIEF: who I am, in numbers, before the work ===== -->
-    <section class="about" id="about-me" aria-labelledby="about-title">
-      <header class="sec-head">
-        <h2 class="display" id="about-title"><span data-i18n="about.title">About me</span></h2>
-      </header>
-
-      <div class="intro">
-        <p class="hero-text" data-i18n="hero.text">Graphic designer with 5+ years building brand and campaign systems. At AWING I take work from concept to production: I set the visual direction for AWING’s own launches, events and Tết packaging, and turn advertisers’ briefs into key visuals, interactive ads and motion for Coca-Cola, Samsung, Grab and Garnier. One idea, carried across every touchpoint, from a social post to a stage screen.</p>
-      </div>
-
-      <ul class="stats">
-        <li class="stat-hero"><b>5+</b><span data-i18n="stats.years">years in brand, campaign and motion design</span></li>
-        <li><b>100+</b><span data-i18n="stats.ads">ads animated and adapted for major advertisers</span></li>
-        <li><b>25+</b><span data-i18n="stats.brands2">brands, from FMCG and banking to real estate and auto</span></li>
-        <li class="stat-skills"><span class="ss-label" data-i18n="stats.skills">What I design</span><p class="ss-list"><span data-i18n="ss.kv">Key visual &amp; brand systems</span><span data-i18n="ss.campaign">Campaign design</span><span data-i18n="ss.pack">Packaging &amp; print</span><span data-i18n="ss.event">Event &amp; exhibition</span><span data-i18n="ss.social">Social design</span><span>Motion</span><span data-i18n="ss.ads">Interactive ads</span><span data-i18n="ss.ai">AI creative production</span></p></li>
+    <!-- ===== ABOUT: one statement that lights up word by word ===== -->
+    <section class="h-about" id="about-me" aria-labelledby="about-title">
+      <p class="h-eyebrow" id="about-title" data-i18n="home.aboutEyebrow">So, who’s Ngọc?</p>
+      <p class="h-statement" id="h-statement" data-i18n="home.statement">Hi, I’m Ngọc <span class="ava"><img src="about%20me/IMG_0979.JPG" alt=""></span> a graphic designer who takes one idea from brief to every touchpoint: key visuals, interactive ads, motion, events and packaging for 25+ brands, from Coca-Cola, Samsung and Grab to Garnier.</p>
+      <ul class="h-stats">
+        <li class="reveal"><b>5+</b><span data-i18n="stats.years">years in brand, campaign and motion design</span></li>
+        <li class="reveal"><b>100+</b><span data-i18n="stats.ads">ads animated and adapted for major advertisers</span></li>
+        <li class="reveal"><b>25+</b><span data-i18n="stats.brands2">brands, from FMCG and banking to real estate and auto</span></li>
       </ul>
     </section>
 
-    <div class="brands">
-      <p class="sr-only" data-i18n="brands.label">Brands I’ve designed for</p>
-      <div class="marquee" role="img" aria-label="Coca-Cola, Samsung, Grab, Garnier, Suntory TEA+, Vinhomes, CGV, Sacombank, Philips, Sprite, Yamaha, Geely, Vietravel, Vietnam Airlines, Acecook, NAPAS, Omnicom Media Group, NTT e-Asia">
-        <ul class="marquee-track" aria-hidden="true"><li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Geely</li><li>Vietravel</li><li>Vietnam Airlines</li><li>Acecook</li><li>NAPAS</li><li>Omnicom Media Group</li><li>NTT e-Asia</li><li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Geely</li><li>Vietravel</li><li>Vietnam Airlines</li><li>Acecook</li><li>NAPAS</li><li>Omnicom Media Group</li><li>NTT e-Asia</li></ul>
+    <!-- ===== CLIP: intro film in a big rounded panel ===== -->
+    <section class="h-clip" id="clip" aria-labelledby="clip-title">
+      <p class="h-eyebrow" id="clip-title" data-i18n="home.clipEyebrow">From brief to every touchpoint, in one clip.</p>
+      <div class="clip-frame reveal">
+        <img class="o3d o-play" src="assets/3d/play.webp" alt="" aria-hidden="true">
+        <!-- Drop the intro film at assets/intro/intro.mp4 and it plays here -->
+        <video id="intro-video" muted loop playsinline preload="none" data-intro="" hidden></video>
+        <div class="clip-soon" id="clip-soon">
+          <span class="clip-tag" data-i18n="home.clipTag">Intro clip</span>
+          <span class="clip-big" data-i18n="home.clipSoon">Coming soon</span>
+        </div>
       </div>
+    </section>
+
+    <!-- Brand ribbon -->
+    <div class="ribbon" role="img" aria-label="Brands I’ve designed for: Coca-Cola, Samsung, Grab, Garnier, Suntory TEA+, Vinhomes, CGV, Sacombank, Philips, Sprite, Yamaha, Vietnam Airlines">
+      <ul class="ribbon-track" aria-hidden="true"><li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Vietnam Airlines</li><li>Coca-Cola</li><li>Samsung</li><li>Grab</li><li>Garnier</li><li>Suntory TEA+</li><li>Vinhomes</li><li>CGV</li><li>Sacombank</li><li>Philips</li><li>Sprite</li><li>Yamaha</li><li>Vietnam Airlines</li></ul>
     </div>
 
-    <!-- ===== SELECTED WORK ===== -->
-    <section class="cases" id="cases" aria-labelledby="cases-title">
-      <header class="sec-head">
-        <h2 class="display" id="cases-title"><span data-i18n="cases.title">Featured projects</span><sup id="cases-count"></sup></h2>
-        <p class="lead" data-i18n="cases.lead">Creative game ads for advertisers first, then brand and campaign systems. Each one in brief: the challenge, then my approach.</p>
+    <!-- ===== CATEGORIES: a big list, the row in focus lights up with its 3D icon and samples ===== -->
+    <section class="h-cats" id="categories-home" aria-labelledby="cats-title">
+      <header class="h-cats-head">
+        <p class="h-eyebrow dark" data-i18n="home.catsEyebrow">What I make</p>
+        <h2 class="h-title" id="cats-title" data-i18n="home.catsTitle">Five things I design every week</h2>
       </header>
-      <nav class="case-index" id="case-index" aria-label="Projects on this page"></nav>
-      <div class="case-list" id="case-list"></div>
-      <div class="cases-more">
-        <a class="btn btn-ink" href="library.html" data-i18n="work.more">See the full Library</a>
+      <ol class="hc-list" id="hc-list">
+        <li class="hc" data-cat="Creative interactive ads"><a href="library.html#cat-creative-interactive-ads">
+          <span class="hc-no">01</span><img class="hc-ic" src="assets/3d/cursor.webp" alt="" aria-hidden="true">
+          <span class="hc-name" data-i18n="hc.ads">Creative interactive ads</span><sup class="hc-count"></sup>
+          <span class="hc-desc" data-i18n="hc.adsD">Playable ads and mini-games at the Wi-Fi login</span>
+          <span class="hc-peek" aria-hidden="true"><img src="Graphic/photo_2026-06-25_16-23-12.jpg" alt="" loading="lazy"><img src="Graphic/1_start.png" alt="" loading="lazy"><img src="Graphic/cathang4.png" alt="" loading="lazy"></span></a></li>
+        <li class="hc" data-cat="Motion"><a href="library.html#cat-motion">
+          <span class="hc-no">02</span><img class="hc-ic" src="assets/3d/play.webp" alt="" aria-hidden="true">
+          <span class="hc-name" data-i18n="hc.motion">Motion</span><sup class="hc-count"></sup>
+          <span class="hc-desc" data-i18n="hc.motionD">Ad spots, social cuts and event films</span>
+          <span class="hc-peek" aria-hidden="true"><img src="assets/posters/Coke_B%C3%A0n%20%C4%83n%20v%C6%B0%E1%BB%A3t%20th%E1%BB%9Di%20gian.jpg" alt="" loading="lazy"><img src="assets/posters/Samsung_Galaxy%20Fold%205.jpg" alt="" loading="lazy"><img src="assets/posters/Sprite.jpg" alt="" loading="lazy"></span></a></li>
+        <li class="hc" data-cat="Event assets"><a href="library.html#cat-event-assets">
+          <span class="hc-no">03</span><img class="hc-ic" src="assets/3d/star.webp" alt="" aria-hidden="true">
+          <span class="hc-name" data-i18n="hc.event">Event assets</span><sup class="hc-count"></sup>
+          <span class="hc-desc" data-i18n="hc.eventD">Booths, backdrops, standees and invitations</span>
+          <span class="hc-peek" aria-hidden="true"><img src="assets/mockups/booth-3d-1.jpg" alt="" loading="lazy"><img src="assets/mockups/standees.jpg" alt="" loading="lazy"><img src="assets/mockups/brochure.jpg" alt="" loading="lazy"></span></a></li>
+        <li class="hc" data-cat="Corporate packaging"><a href="library.html#cat-corporate-packaging">
+          <span class="hc-no">04</span><img class="hc-ic" src="assets/3d/gift.webp" alt="" aria-hidden="true">
+          <span class="hc-name" data-i18n="hc.pack">Corporate packaging</span><sup class="hc-count"></sup>
+          <span class="hc-desc" data-i18n="hc.packD">Tết gift sets, lì xì and greeting cards</span>
+          <span class="hc-peek" aria-hidden="true"><img src="assets/mockups/gift-box.jpg" alt="" loading="lazy"><img src="assets/mockups/lixi-2025-envelopes.jpg" alt="" loading="lazy"><img src="assets/mockups/tet-2023-cards.jpg" alt="" loading="lazy"></span></a></li>
+        <li class="hc" data-cat="Social"><a href="library.html#cat-social">
+          <span class="hc-no">05</span><img class="hc-ic" src="assets/3d/heart.webp" alt="" aria-hidden="true">
+          <span class="hc-name" data-i18n="hc.social">Social</span><sup class="hc-count"></sup>
+          <span class="hc-desc" data-i18n="hc.socialD">Launch series and campaign posts</span>
+          <span class="hc-peek" aria-hidden="true"><img src="Graphic/624567569_1195473722748452_3918337182072498481_n.jpg" alt="" loading="lazy"><img src="Graphic/746842846_1650377743146660_5337563567392814928_n.jpg" alt="" loading="lazy"><img src="Graphic/777327862_1680666336784467_8691854386663964621_n.jpg" alt="" loading="lazy"></span></a></li>
+      </ol>
+      <a class="hc-projects reveal" href="projects.html">
+        <span class="hc-p-label" data-i18n="home.projLabel">Featured projects</span>
+        <span class="hc-p-text" data-i18n="home.projText">10 case studies: the brief, the idea and every piece it became.</span>
+        <span class="hc-p-go" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="h-contact" id="contact" aria-labelledby="contact-title">
+      <img class="o3d o-heart" src="assets/3d/heart.webp" alt="" aria-hidden="true">
+      <p class="h-eyebrow dark" data-i18n="about.contact">Contact</p>
+      <h2 class="h-title" id="contact-title" data-i18n="contact.title">Let’s make things move</h2>
+      <p class="h-contact-lead" data-i18n="contact.lead">Hiring a senior graphic designer who can take a brand or campaign from one idea to every touchpoint? I’d love to talk.</p>
+      <ul class="h-lines">
+        <li><span>Email</span><button type="button" class="copy-line" data-copy-email>ngochn271099@gmail.com</button></li>
+        <li><span data-i18n="contact.phone">Phone</span><a href="tel:+84934238188">0934 238 188</a></li>
+        <li><span data-i18n="contact.status">Status</span><span data-i18n="contact.avail">Hanoi · Open to full-time Senior Graphic Designer roles</span></li>
+      </ul>
+      <div class="h-ctas left">
+        <a class="pill pill-ink" href="mailto:ngochn271099@gmail.com" data-copy-email data-i18n="contact.cta">Email me</a>
+        <a class="pill pill-rose" href="assets/cv/Hoang-Hoa-Ngoc-CV.pdf" download data-i18n="contact.cv">Download CV (PDF)</a>
       </div>
     </section>
 
-    <!-- ===== EXPERIENCE: proof behind the work, after the work ===== -->
-    <section class="about experience" id="experience" aria-labelledby="exp-sec-title">
-      <header class="sec-head">
-        <h2 class="display" id="exp-sec-title"><span data-i18n="exp.title">Experience</span></h2>
-        <p class="lead" data-i18n="exp.secLead">5+ years in campaign and social design, the last 2+ at senior-level scope: leading visual direction, mentoring designers and running AI-powered production.</p>
-      </header>
-      <div class="about-grid">
-        <div class="exp">
-          <details class="job" open>
-            <summary class="job-sumrow">
-              <span class="job-head">
-                <span class="job-co">AWING <span class="muted">Technologies and Media</span></span>
-                <span class="job-date"><span>03/2022 – </span><span data-i18n="exp.now">Now</span></span>
-              </span>
-              <span class="job-role">Graphic &amp; Motion Designer <span class="chip" data-i18n="exp.seniorScope">Senior-level scope</span></span>
-              <span class="job-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="job-body">
-            <p class="job-sum" data-i18n="x2.sum">I own visuals end to end, from concept to production, for advertisers on AWING’s Wi-Fi network and for AWING’s own brand.</p>
-            <div class="scopes">
-              <div class="scope">
-                <p class="scope-label" data-i18n="x2.g1">Creative &amp; campaign design</p>
-                <ul class="sow">
-                  <li data-i18n="sw.concept">Creative concepts &amp; visual direction from brief</li>
-                  <li data-i18n="sw.kv">Key visual / main visual &amp; campaign visual systems</li>
-                  <li data-i18n="sw.rollout">Multi-touchpoint rollout &amp; cross-platform adaptation</li>
-                  <li data-i18n="sw.banner">Banners (in-app / web), display &amp; ad screens</li>
-                  <li data-i18n="sw.pack">Packaging, print &amp; POSM</li>
-                  <li data-i18n="sw.event">Event, exhibition &amp; booth design (3D preview)</li>
-                </ul>
-              </div>
-              <div class="scope">
-                <p class="scope-label" data-i18n="x2.g2">Social design &amp; content</p>
-                <ul class="sow">
-                  <li data-i18n="sw.always">Always-on content: Facebook, Instagram, LinkedIn</li>
-                  <li data-i18n="sw.formats">Posts, carousels, video covers &amp; short-form visuals</li>
-                  <li data-i18n="sw.series">Launch series &amp; social design systems</li>
-                  <li data-i18n="sw.moments">Visual ideas from communication goals &amp; cultural moments</li>
-                </ul>
-              </div>
-              <div class="scope">
-                <p class="scope-label" data-i18n="x2.g3">AI-powered creative production</p>
-                <ul class="sow">
-                  <li data-i18n="sw.workflow">Prompt → generate → refine → final output</li>
-                  <li data-i18n="sw.prompt">Concept &amp; prompt development (Claude, ChatGPT, Gemini)</li>
-                  <li data-i18n="sw.img">AI image generation &amp; refinement (ChatGPT, Gemini, Firefly)</li>
-                  <li data-i18n="sw.video">Short-form AI video (Higgsfield, Kling, Runway)</li>
-                </ul>
-              </div>
-              <div class="scope">
-                <p class="scope-label" data-i18n="x2.g4">Motion, interactive &amp; leadership</p>
-                <ul class="sow">
-                  <li data-i18n="sw.motion">Motion design &amp; ad adaptation to channel specs</li>
-                  <li data-i18n="sw.interactive">Interactive / gamified ad flows &amp; screen UI</li>
-                  <li data-i18n="sw.mentor">Mentoring &amp; design review</li>
-                  <li data-i18n="sw.cross">Cross-functional work with marketing, sales, copywriters, motion</li>
-                  <li data-i18n="sw.vendor">Print vendors &amp; event agencies</li>
-                </ul>
-              </div>
-            </div>
-            </div>
-          </details>
-
-          <details class="job">
-            <summary class="job-sumrow">
-              <span class="job-head">
-                <span class="job-co">GHTK <span class="muted">Giao Hàng Tiết Kiệm</span></span>
-                <span class="job-date">08/2021 – 01/2022</span>
-              </span>
-              <span class="job-role">Employer Branding &amp; Designer <span class="chip" data-i18n="exp.collab">Collaborator</span></span>
-              <span class="job-toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="job-body">
-            <ul class="sow">
-              <li data-i18n="sw.ghtk1">Recruitment fanpage images &amp; video</li>
-              <li data-i18n="sw.ghtk2">Employer branding content</li>
-              <li data-i18n="sw.ghtk3">Event collateral: brochures, banners, standees, catalogs, backdrops</li>
-            </ul>
-          </div>
-          </details>
-
-          <div class="exp-grid">
-            <div class="card">
-              <p class="card-label" data-i18n="exp.analog">Core skills</p>
-              <ul class="chips">
-                <li data-i18n="sk.ad">Art direction</li>
-                <li data-i18n="sk.brand">Brand &amp; key visual systems</li>
-                <li data-i18n="sk.social">Social design systems</li>
-                <li data-i18n="sk.rollout">Multi-touchpoint rollout</li>
-                <li data-i18n="sk.concept">Concept development</li>
-                <li data-i18n="sk.type">Typography</li>
-                <li data-i18n="sk.print">Print &amp; packaging production</li>
-                <li data-i18n="sk.research">Research</li>
-              </ul>
-            </div>
-            <div class="card">
-              <p class="card-label" data-i18n="exp.tools">Toolkit</p>
-              <ul class="chips">
-                <li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>After Effects</li><li>Premiere Pro</li><li>Figma</li><li>Canva</li><li>Claude</li><li>ChatGPT</li><li>Gemini</li><li>Adobe Firefly</li><li>Higgsfield</li><li>Kling</li><li>Runway</li>
-              </ul>
-            </div>
-            <div class="card">
-              <p class="card-label" data-i18n="exp.edu">Education</p>
-              <dl class="edu">
-                <div><dt>Arena Multimedia</dt><dd>2D Graphic Design</dd><dd class="muted">2021 – 2022</dd></div>
-                <div><dt data-i18n="exp.hust">Hanoi University of Science &amp; Technology</dt><dd data-i18n="exp.chem">Chemical Engineering</dd><dd class="muted">2017 – 2021</dd></div>
-              </dl>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-    <!-- ===== CONTACT: last thing on the page ===== -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-          <div class="contact-card">
-            <h3 class="col-label" data-i18n="about.contact">Contact</h3>
-            <p class="contact-title" id="contact-title"><span aria-hidden="true">[</span><span data-i18n="contact.title">Let’s make things move</span><span aria-hidden="true">]</span></p>
-            <p class="contact-lead" data-i18n="contact.lead">Hiring a senior graphic designer who can take a brand or campaign from one idea to every touchpoint? I’d love to talk.</p>
-            <ul class="contact-lines">
-              <li><span class="muted">Email</span><button type="button" class="copy-line" data-copy-email>ngochn271099@gmail.com</button></li>
-              <li><span class="muted" data-i18n="contact.phone">Phone</span><a href="tel:+84934238188">0934 238 188</a></li>
-              <li><span class="muted" data-i18n="contact.status">Status</span><span data-i18n="contact.avail">Hanoi · Open to full-time Senior Graphic Designer roles</span></li>
-            </ul>
-            <div class="contact-btns">
-              <a class="btn btn-ink" href="mailto:ngochn271099@gmail.com" data-copy-email data-i18n="contact.cta">Email me</a>
-              <a class="btn btn-outline" href="assets/cv/Hoang-Hoa-Ngoc-CV.pdf" download data-i18n="contact.cv">Download CV (PDF)</a>
-            </div>
-          </div>
-    </section>
+    <!-- Giant wordmark with a ribbon across it -->
+    <div class="h-mark" aria-hidden="true">
+      <span class="h-mark-word">Ngọc</span>
+      <div class="ribbon tilt"><ul class="ribbon-track"><li>One idea, every touchpoint</li><li>Key visuals</li><li>Interactive ads</li><li>Motion</li><li>Events</li><li>Packaging</li><li>One idea, every touchpoint</li><li>Key visuals</li><li>Interactive ads</li><li>Motion</li><li>Events</li><li>Packaging</li></ul></div>
+      <img class="o3d o-knot2" src="assets/3d/knot.webp" alt="">
+      <img class="o3d o-gift2" src="assets/3d/gift.webp" alt="">
+    </div>
   </main>
 
   <footer class="footer">
@@ -256,10 +185,11 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </dialog>
 
-  <script src="assets/files.js?v=16"></script>
-  <script src="assets/mockups.js?v=16"></script>
-  <script src="assets/i18n.js?v=16"></script>
-  <script src="assets/content.js?v=16"></script>
-  <script src="assets/main.js?v=16"></script>
+  <script src="assets/files.js?v=18"></script>
+  <script src="assets/mockups.js?v=18"></script>
+  <script src="assets/i18n.js?v=18"></script>
+  <script src="assets/content.js?v=18"></script>
+  <script src="assets/main.js?v=18"></script>
+  <script src="assets/home.js?v=18"></script>
 </body>
 </html>

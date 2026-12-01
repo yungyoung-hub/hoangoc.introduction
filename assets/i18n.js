@@ -62,16 +62,24 @@ window.I18N_UI = {
 
 // Section copy, keyed by folder name
 window.I18N_SECTIONS = {
-  'Graphic': {
-    en: { name: 'Graphic', desc: 'Interactive ad flows, digital ad campaigns and strategic social key visuals.' },
-    vi: { name: 'Đồ họa', desc: 'Flow quảng cáo tương tác, chiến dịch quảng cáo số và key visual mạng xã hội mang tính chiến lược.' },
+  'Creative interactive ads': {
+    en: { name: 'Creative interactive ads', desc: 'Playable ads, quizzes and mini-games that run at the Wi-Fi login: every screen of the flow.' },
+    vi: { name: 'Quảng cáo tương tác', desc: 'Quảng cáo để chơi, câu đố và mini-game chạy ngay ở bước đăng nhập Wi-Fi: đủ mọi màn hình của flow.' },
   },
   'Motion': {
     en: { name: 'Motion', desc: 'Ad spots, social cuts, animated banners and event films for advertisers.' },
     vi: { name: 'Motion', desc: 'Video quảng cáo, video mạng xã hội, banner động và phim sự kiện cho các nhà quảng cáo.' },
   },
-  'Packaging & Event Assets': {
-    en: { name: 'Packaging & Event Assets', desc: 'Festive packaging, gift sets, greeting cards, corporate brochures, standees and comprehensive event spaces.' },
-    vi: { name: 'Bao bì & Ấn phẩm sự kiện', desc: 'Bao bì dịp lễ Tết, bộ quà tặng, thiệp chúc mừng, brochure doanh nghiệp, standee và không gian sự kiện trọn gói.' },
+  'Event assets': {
+    en: { name: 'Event assets', desc: 'Booths, backdrops, standees, LCD banners, brochures and invitations.' },
+    vi: { name: 'Ấn phẩm sự kiện', desc: 'Booth, backdrop, standee, banner LCD, brochure và thư mời.' },
+  },
+  'Corporate packaging': {
+    en: { name: 'Corporate packaging', desc: 'Tết gift sets, lì xì envelopes, greeting cards and stickers for AWING.' },
+    vi: { name: 'Bao bì doanh nghiệp', desc: 'Bộ quà Tết, bao lì xì, thiệp chúc mừng và sticker cho AWING.' },
+  },
+  'Social': {
+    en: { name: 'Social', desc: 'Launch series, product posts and campaign key visuals for AWING’s channels.' },
+    vi: { name: 'Mạng xã hội', desc: 'Chuỗi bài ra mắt, bài giới thiệu sản phẩm và key visual chiến dịch cho các kênh của AWING.' },
   },
 };

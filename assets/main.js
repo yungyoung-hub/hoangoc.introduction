@@ -24,7 +24,8 @@
 
   /* ---------- Per-section settings ---------- */
   const META = {
-    'Graphic': { cover: 'Graphic/818206114_1712093213641779_1413620957470381591_n.jpg' }, // MMA Smarties 2026 shortlist
+    'Creative interactive ads': { cover: 'Graphic/photo_2026-06-25_16-23-12.jpg', order: [/^photo_/, /^\d_/, /awing_mcd/, /cathang/, /creative camp/] },
+    'Social': { cover: 'Graphic/818206114_1712093213641779_1413620957470381591_n.jpg' }, // MMA Smarties 2026 shortlist
     'Motion': {
       cover: 'Motion/Samsung_Galaxy Fold 5.mp4',
       noGroup: true, // every video stands on its own
@@ -63,10 +64,8 @@
         /^vn plane window/,
       ],
     },
-    'Packaging & Event Assets': {
-      cover: 'assets/mockups/lixi-2025-cards.jpg', // Happy New Year 2025 cards
-      order: [/ny gift_box/, /file explorer|^quà tết-/, /2025_printed/, /^card 2024/, /mma booth/, /^backdrop$/, /banner lcd/, /2023_v1/, /^standee/, /^brochure/],
-    },
+    'Event assets': { cover: 'Packaging & Event Assets/MMA booth.png', order: [/mma booth/, /^backdrop$/, /banner lcd/, /^standee/, /^brochure/] },
+    'Corporate packaging': { cover: 'assets/mockups/lixi-2025-cards.jpg', order: [/ny gift_box/, /^quà tết-/, /2025_printed/, /^card 2024/, /2023_v1/] },
   };
 
   /* ---------- Grouping ----------
@@ -148,6 +147,7 @@
     units.forEach((u, ui) => u.view.forEach((src, fi) => flat.push({ src, ui, fi, size: u.view.length })));
     return { name, id: slug(name), cover: meta.cover, units, flat };
   });
+  window.LIB_COUNTS = Object.fromEntries(data.map((c) => [c.name, c.units.length])); // used by the home page
 
   /* ---------- Render ---------- */
   const listEl = document.getElementById('cat-list');

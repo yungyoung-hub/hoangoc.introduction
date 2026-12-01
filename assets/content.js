@@ -327,7 +327,7 @@ window.CASES = [
     id: 'ntt', group: 'branding', client: 'AWING × NTT e-Asia', year: '2024',
     cover: 'assets/projects/ntt/mockup-cover.jpg',
     tags: ['Event identity', 'Bilingual JP–VN', 'Print', '3D preview'],
-    match: { cat: 'Packaging & Event Assets', re: /^backdrop$/ },
+    match: { cat: 'Event assets', re: /^backdrop$/ },
     facts: [
       { n: 'Meliá', en: 'Meliá Hanoi ballroom, 15 March 2024, in Japanese and Vietnamese', vi: 'hội trường Meliá Hà Nội, 15/3/2024, song ngữ Nhật – Việt' },
       { n: '$10M+', en: 'strategic investment announced: “tens of millions of USD”', vi: 'đầu tư chiến lược được công bố: “hàng chục triệu USD”' },
@@ -357,7 +357,7 @@ window.CASES = [
       { n: 'Sheraton', en: 'Sheraton Saigon Hotel, Ho Chi Minh City', vi: 'Sheraton Saigon Hotel, TP. Hồ Chí Minh' },
       { n: 'MMA', en: 'Innovate Vietnam: a tech exhibition and conference for marketers', vi: 'Innovate Vietnam: triển lãm và hội nghị công nghệ dành cho marketer' },
     ],
-    match: { cat: 'Packaging & Event Assets', re: /mma booth/ },
+    match: { cat: 'Event assets', re: /mma booth/ },
     img: ['assets/projects/mma/booth-live.mp4', 'assets/projects/mma/booth-photo.jpg', M + 'booth-3d-1.jpg', P + 'MMA booth.png', M + 'brochure.jpg', P + 'brochure.png'],
     en: {
       title: 'MMA Innovate Vietnam: AWING booth & brochure',
@@ -377,7 +377,7 @@ window.CASES = [
     cover: 'assets/projects/weather/stack.jpg',
     noStrip: true,
     tags: ['Product launch', 'Social campaign', 'Ad formats'],
-    match: { cat: 'Graphic', re: /^774042625_/ },
+    match: { cat: 'Social', re: /^774042625_/ },
     img: ['assets/projects/weather/stack.jpg', G + '774042625_1676089417242159_8958395339245005822_n.jpg', G + '777327862_1680666336784467_8691854386663964621_n.jpg', G + '777988242_1682323296618771_3435825282868780190_n.jpg', G + '798664154_1698729138311520_2450761588940597726_n.jpg', G + '798182040_1698729041644863_9042572822805864529_n.jpg', G + '798182041_1698729048311529_8008127201095629401_n.jpg'],
     en: {
       title: 'Weather-based Ads: launching a new ad product',
@@ -396,7 +396,7 @@ window.CASES = [
     id: 'tet-gift', group: 'branding', client: 'AWING', year: '2025',
     cover: T + 'mockup-set.jpg',
     tags: ['Packaging', 'Illustration', 'Print', 'Interactive ad'],
-    match: { cat: 'Packaging & Event Assets', re: /ny gift_box/ },
+    match: { cat: 'Corporate packaging', re: /ny gift_box/ },
     facts: [
       { n: '6', en: 'touchpoints: box, stickers, product cards, calendar, postcards, mug', vi: 'điểm chạm: hộp, sticker, thẻ sản phẩm, lịch, postcard, cốc' },
       { n: '3', en: 'regions’ specialties: North, Central, South', vi: 'đặc sản ba miền Bắc, Trung, Nam' },
@@ -420,7 +420,7 @@ window.CASES = [
     id: 'lixi-2025', group: 'branding', client: 'AWING', year: '2025',
     cover: 'assets/projects/lixi-2025/mockup-set.jpg',
     tags: ['Packaging', 'Illustration', 'Print'],
-    match: { cat: 'Packaging & Event Assets', re: /2025_printed/ },
+    match: { cat: 'Corporate packaging', re: /2025_printed/ },
     img: ['assets/projects/lixi-2025/mockup-set.jpg', M + 'lixi-2025-envelopes.jpg', M + 'lixi-2025-cards.jpg', M + 'lixi-2025-folded.jpg', M + 'lixi-2025-front-back.jpg', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-01.png', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-02.png', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-03.png', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-04.png', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-05.png', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-06.png', P + 'AWING_lì xì thiệp tết 2025_printed version_v1.0-07.png'],
     en: {
       title: 'Tết 2025 lucky-money envelopes & cards',
@@ -547,3 +547,35 @@ window.CASES.sort((a, b) => (CASE_ORDER.indexOf(a.id) + 1 || 99) - (CASE_ORDER.i
     ],
   });
 })();
+
+/* ---------- Home page (v17) ---------- */
+Object.assign(window.I18N_VI, {
+  'nav.projects': 'Dự án',
+  'skip': 'Bỏ qua tới nội dung',
+  'home.kicker': 'Senior Graphic Designer cho',
+  'home.chip1': 'Quảng cáo tương tác',
+  'home.chip2': 'Hà Nội · 5+ năm',
+  'home.chip3': 'Bao bì',
+  'home.chip4': 'Key visual',
+  'home.ctaWork': 'Xem dự án',
+  'home.ctaCv': 'Tải CV',
+  'home.aboutEyebrow': 'Vậy Ngọc là ai?',
+  'home.statement': 'Xin chào, tôi là Ngọc <span class="ava"><img src="about%20me/IMG_0979.JPG" alt=""></span> graphic designer đưa một ý tưởng từ brief đến mọi điểm chạm: key visual, quảng cáo tương tác, motion, sự kiện và bao bì cho hơn 25 thương hiệu, từ Coca-Cola, Samsung, Grab đến Garnier.',
+  'home.clipEyebrow': 'Từ brief đến mọi điểm chạm, gói gọn trong một clip.',
+  'home.clipTag': 'Clip giới thiệu',
+  'home.clipSoon': 'Sắp ra mắt',
+  'home.catsEyebrow': 'Tôi làm gì',
+  'home.catsTitle': 'Năm mảng tôi thiết kế mỗi tuần',
+  'hc.ads': 'Quảng cáo tương tác',
+  'hc.adsD': 'Quảng cáo để chơi và mini-game ở bước đăng nhập Wi-Fi',
+  'hc.motion': 'Motion',
+  'hc.motionD': 'Video quảng cáo, video social và phim sự kiện',
+  'hc.event': 'Ấn phẩm sự kiện',
+  'hc.eventD': 'Booth, backdrop, standee và thư mời',
+  'hc.pack': 'Bao bì doanh nghiệp',
+  'hc.packD': 'Bộ quà Tết, bao lì xì và thiệp chúc mừng',
+  'hc.social': 'Mạng xã hội',
+  'hc.socialD': 'Chuỗi bài ra mắt và bài đăng chiến dịch',
+  'home.projLabel': 'Dự án nổi bật',
+  'home.projText': '10 case study: brief, ý tưởng và mọi ấn phẩm sinh ra từ ý tưởng đó.',
+});
