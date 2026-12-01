@@ -67,8 +67,12 @@
     });
     const pick = srcs.slice(0, 12);
     if (!pick.length) return;
-    const imgs = (dup) => pick.map((p) => `<img data-src="${encodeURI(p.normalize('NFC'))}" alt=""${dup ? ' aria-hidden="true"' : ''} decoding="async">`).join('');
-    li.querySelector('a').insertAdjacentHTML('afterbegin', `<span class="hc-run" aria-hidden="true"><span class="hc-track">${imgs(false)}${imgs(true)}</span></span>`);
+    // Pieces stream out from behind the word: the left half runs left, the right half runs right
+    const half = Math.ceil(pick.length / 2);
+    const L = pick.slice(0, half), R = pick.length > 1 ? pick.slice(half) : pick;
+    const imgs = (list) => list.map((p) => `<img data-src="${encodeURI(p.normalize('NFC'))}" alt="" decoding="async">`).join('');
+    const side = (cls, list) => { const set = imgs(list.length < 3 ? list.concat(list, list) : list); return `<span class="hc-side ${cls}"><span class="hc-track">${set}${set}</span></span>`; };
+    li.querySelector('a').insertAdjacentHTML('afterbegin', `<span class="hc-run" aria-hidden="true">${side('l', L)}${side('r', R)}</span>`);
   });
   const loadRow = (li) => li.querySelectorAll('.hc-track img[data-src]').forEach((im) => { im.src = im.dataset.src; im.removeAttribute('data-src'); });
   let hoverRow = null;

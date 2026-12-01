@@ -589,3 +589,9 @@ Object.assign(window.I18N_VI, {
   'p.lead': 'Quảng cáo game sáng tạo cho nhà quảng cáo trước, sau đó là hệ thống thương hiệu và chiến dịch. Mỗi dự án tóm gọn: bài toán, rồi cách tôi giải quyết.',
   'p.expEyebrow': 'Kinh nghiệm',
 });
+Object.assign(window.I18N_VI, {
+  'nav.home': 'Trang chủ',
+  'nav.cases': 'Dự án nổi bật',
+  'nav.contact': 'Liên hệ',
+  'home.expTitle': 'Nơi tôi đã làm việc',
+});

@@ -1476,3 +1476,9 @@ body { background: var(--blush); }
   .nav-cta::after { content: none; }
 }
 @media (max-width: 360px) { .nav ul a { padding: 6px 5px; } }
+
+/* v21 nav: Home · Featured projects · Contact | lang | CV */
+@media (max-width: 760px) {
+  .nav ul li:nth-child(3) { display: list-item; }
+  .nav ul li:first-child, .nav-cv { display: none; }
+}

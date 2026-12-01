@@ -103,3 +103,34 @@ body.v3 .grid-wrap.is-collapsed::after { background: linear-gradient(rgba(239, 2
 /* Footer */
 body.v3 .footer { background: var(--blush); color: var(--ink2); border-top: 1px solid var(--line); }
 @media (max-width: 760px) { .p-o1 { width: 56px; left: 2%; top: 9%; } }
+
+/* =========================================================
+   v21 — Featured projects in the home page mood: charcoal stage,
+   each project a pastel block with a black outline, soft 3D objects
+   ========================================================= */
+body.v3:has(.page-projects) { background: var(--ink2); }
+body.v3 .page-projects .cases { background: var(--ink2); color: var(--cream); padding-top: clamp(20px, 3vw, 40px); }
+body.v3 .page-projects .cs-group-head { color: var(--cream); }
+body.v3 .page-projects .cs-group-title { background: var(--cream); color: var(--ink2); }
+body.v3 .page-projects .cs-group[data-group="branding"] .cs-group-title { background: var(--lav); color: var(--ink2); }
+body.v3 .page-projects :is(.cs-group-desc, .cs-group-count) { color: rgba(239, 237, 232, .6); }
+body.v3 .page-projects .cs { border: 1px solid var(--ink2); border-radius: 28px; color: var(--ink2); box-shadow: none; }
+body.v3 .page-projects .cs-group-list > .cs:nth-child(5n+1) { background: var(--rose); }
+body.v3 .page-projects .cs-group-list > .cs:nth-child(5n+2) { background: var(--lav); }
+body.v3 .page-projects .cs-group-list > .cs:nth-child(5n+3) { background: var(--butter); }
+body.v3 .page-projects .cs-group-list > .cs:nth-child(5n+4) { background: var(--sage); }
+body.v3 .page-projects .cs-group-list > .cs:nth-child(5n+5) { background: var(--cream); }
+body.v3 .page-projects .cs :is(.case-title, p, dt, dd, li, span) { color: inherit; }
+body.v3 .page-projects .cs :is(.cs-meta dt, .cs-step dt) { color: rgba(22, 21, 21, .55); }
+body.v3 .page-projects .cs-meta { border-top: 1px solid rgba(22, 21, 21, .18); }
+body.v3 .page-projects .cs-facts li, body.v3 .page-projects .cs-facts li:nth-child(n) { background: rgba(255, 255, 255, .6); }
+body.v3 .page-projects .cs-step-no { color: var(--ink2); }
+body.v3 .page-projects :is(.case-tags li, .chip) { background: rgba(255, 255, 255, .7); border: 1px solid rgba(22, 21, 21, .2); }
+body.v3 .page-projects .mr-thumbs button { border: 1px solid var(--ink2); border-radius: 10px; }
+body.v3 .page-projects .cs-visual { border-radius: 18px; overflow: hidden; }
+body.v3 .page-projects .cs-post { background: rgba(255, 255, 255, .6); border: 0; }
+
+/* Closing block back to contact */
+.p-end { position: relative; background: var(--cream); color: var(--ink2); display: grid; justify-items: center; gap: 22px; text-align: center; padding: clamp(80px, 10vw, 150px) var(--gut); overflow: hidden; }
+.p-end-title { font-family: var(--heavy); font-weight: 900; font-stretch: 112%; letter-spacing: -.05em; line-height: 1.02; font-size: clamp(44px, 7vw, 116px); max-width: 12ch; padding-top: .08em; }
+.p-o4 { width: clamp(70px, 8vw, 130px); left: 8%; top: 18%; animation: bob 6s ease-in-out infinite; filter: drop-shadow(0 24px 30px rgba(0, 0, 0, .18)); }
