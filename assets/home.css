@@ -362,3 +362,55 @@ body.is-home { background: var(--ink2); color: var(--cream); }
   .h-exp .scopes { grid-template-columns: 1fr; }
 }
 @media (max-width: 960px) { .h-final .o-heart { display: none; } }
+
+/* =========================================================
+   v24 — hero is the name only, portrait beside the statement,
+   brand marquee, category strips kept clear of the word
+   ========================================================= */
+.h-hero { padding-bottom: clamp(110px, 12vw, 170px); min-height: 88svh; }
+
+/* About: big portrait left, statement right */
+.h-about { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; justify-items: stretch; gap: clamp(32px, 6vw, 96px); max-width: 1320px; margin: 0 auto; }
+.h-about-text { display: grid; gap: 22px; justify-items: start; }
+.h-about .h-statement { text-align: left; max-width: 18ch; font-size: clamp(30px, 3.9vw, 62px); }
+.h-portrait { position: relative; margin: 0; padding: 10px; background: #fff; border-radius: 16px; rotate: -3deg; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .7); width: min(100%, 460px); justify-self: center; }
+.h-portrait > img:first-child { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 48% 28%; border-radius: 9px; }
+.h-portrait .chip-y { left: auto; right: -22px; bottom: 34px; font-size: clamp(13px, 1.1vw, 16px); padding: 8px 14px; rotate: 4deg; }
+.hp-3d { position: absolute; width: clamp(70px, 8vw, 120px); left: -34px; top: -30px; animation: bob 6s ease-in-out infinite; filter: drop-shadow(0 16px 20px rgba(0, 0, 0, .35)); }
+@media (max-width: 860px) {
+  .h-about { grid-template-columns: 1fr; justify-items: center; }
+  .h-about-text { justify-items: center; }
+  .h-about .h-statement { text-align: center; }
+  .h-portrait { width: min(78%, 360px); }
+  .h-portrait .chip-y { right: -12px; }
+  .hp-3d { left: -18px; top: -22px; }
+}
+
+/* Brands: two rows looping without a seam (home.js duplicates each row) */
+.brand-marquee { display: grid; gap: 10px; width: 100vw; margin-left: calc(50% - 50vw); overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.bm-row { display: flex; gap: 10px; width: max-content; animation: bm-run 40s linear infinite; }
+.bm-row.rev { animation-direction: reverse; animation-duration: 46s; }
+.brand-marquee:hover .bm-row { animation-play-state: paused; }
+.bm-row li {
+  flex: none; border: 1px solid rgba(239, 237, 232, .28); border-radius: 999px; padding: 12px 22px; white-space: nowrap;
+  font-family: var(--heavy); font-stretch: 105%; font-weight: 800; letter-spacing: -.02em;
+  font-size: clamp(16px, 1.6vw, 24px); color: var(--cream); transition: background-color .2s, color .2s;
+}
+.bm-row li:nth-child(4n+1):hover { background: var(--rose); }
+.bm-row li:nth-child(4n+2):hover { background: var(--lav); }
+.bm-row li:nth-child(4n+3):hover { background: var(--butter); }
+.bm-row li:nth-child(4n+4):hover { background: var(--sage); }
+.bm-row li:hover { color: var(--ink2); border-color: transparent; }
+@keyframes bm-run { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .bm-row { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } }
+
+/* Categories: the strips start at the edge of the word, never under it */
+.hc-run { gap: var(--hole, 40vw); }
+.hc-side { flex: 1 1 0; min-width: 0; }
+@media (max-width: 760px) {
+  /* Narrow screens: the word fills the row, so the strip runs on its own line underneath */
+  .hc a { padding-bottom: 66px; }
+  .hc-run { top: auto; bottom: 8px; translate: none; height: 52px; gap: 0; }
+  .hc-side.l { mask-image: linear-gradient(90deg, transparent, #000 25%); }
+  .hc-side.r { mask-image: linear-gradient(270deg, transparent, #000 25%); }
+}

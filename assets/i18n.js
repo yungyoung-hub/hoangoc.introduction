@@ -74,9 +74,9 @@ window.I18N_SECTIONS = {
     en: { name: 'Event assets', desc: 'Booths, backdrops, standees, LCD banners, brochures and invitations.' },
     vi: { name: 'Ấn phẩm sự kiện', desc: 'Booth, backdrop, standee, banner LCD, brochure và thư mời.' },
   },
-  'Corporate packaging': {
-    en: { name: 'Corporate packaging', desc: 'Tết gift sets, lì xì envelopes, greeting cards and stickers for AWING.' },
-    vi: { name: 'Bao bì doanh nghiệp', desc: 'Bộ quà Tết, bao lì xì, thiệp chúc mừng và sticker cho AWING.' },
+  'Packaging': {
+    en: { name: 'Packaging', desc: 'Tết gift sets, lì xì envelopes, greeting cards and stickers for AWING.' },
+    vi: { name: 'Bao bì', desc: 'Bộ quà Tết, bao lì xì, thiệp chúc mừng và sticker cho AWING.' },
   },
   'Social': {
     en: { name: 'Social', desc: 'Launch series, product posts and campaign key visuals for AWING’s channels.' },

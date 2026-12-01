@@ -63,7 +63,7 @@ window.FILES = {
     "Packaging & Event Assets/standee 3.png",
     "Packaging & Event Assets/thư mời awing ver mới-01.png"
   ],
-  "Corporate packaging": [
+  "Packaging": [
     "Packaging & Event Assets/AWING_lì xì thiệp tết 2025_printed version_v1.0-01.png",
     "Packaging & Event Assets/AWING_lì xì thiệp tết 2025_printed version_v1.0-02.png",
     "Packaging & Event Assets/AWING_lì xì thiệp tết 2025_printed version_v1.0-03.png",

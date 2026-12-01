@@ -65,7 +65,7 @@
       ],
     },
     'Event assets': { cover: 'Packaging & Event Assets/MMA booth.png', order: [/mma booth/, /^backdrop$/, /banner lcd/, /^standee/, /^brochure/] },
-    'Corporate packaging': { cover: 'assets/mockups/lixi-2025-cards.jpg', order: [/ny gift_box/, /^quà tết-/, /2025_printed/, /^card 2024/, /2023_v1/] },
+    'Packaging': { cover: 'assets/mockups/lixi-2025-cards.jpg', order: [/ny gift_box/, /^quà tết-/, /2025_printed/, /^card 2024/, /2023_v1/] },
   };
 
   /* ---------- Grouping ----------

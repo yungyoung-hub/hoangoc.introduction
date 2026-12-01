@@ -74,6 +74,26 @@
     const side = (cls, list) => { const set = imgs(list.length < 3 ? list.concat(list, list) : list); return `<span class="hc-side ${cls}"><span class="hc-track">${set}${set}</span></span>`; };
     li.querySelector('a').insertAdjacentHTML('afterbegin', `<span class="hc-run" aria-hidden="true">${side('l', L)}${side('r', R)}</span>`);
   });
+  // Leave a hole in the middle of each strip as wide as the word, so pieces never run under the text
+  function holes() {
+    rows.forEach((li) => {
+      const a = li.querySelector('a');
+      const parts = [...a.querySelectorAll('.hc-ic, .hc-name, .hc-count')].filter((el) => el.offsetWidth);
+      if (!parts.length) return;
+      const l = Math.min(...parts.map((el) => el.getBoundingClientRect().left));
+      const r = Math.max(...parts.map((el) => el.getBoundingClientRect().right));
+      li.style.setProperty('--hole', Math.ceil(r - l + 32) + 'px');
+    });
+  }
+  holes();
+  if (document.fonts) document.fonts.ready.then(holes);
+  addEventListener('resize', holes);
+
+  /* ---------- Brands: each row rendered twice for a seamless loop ---------- */
+  document.querySelectorAll('.bm-row').forEach((ul) => {
+    [...ul.children].forEach((li) => { const c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); ul.append(c); });
+  });
+
   const loadRow = (li) => li.querySelectorAll('.hc-track img[data-src]').forEach((im) => { im.src = im.dataset.src; im.removeAttribute('data-src'); });
   let hoverRow = null;
   function focusRows() {
@@ -134,7 +154,7 @@
   }
 
   /* ---------- Language changes rebuild the statement and the rotating word ---------- */
-  document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setTimeout(() => { split(); setWord(); }, 0)));
+  document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setTimeout(() => { split(); setWord(); holes(); }, 0)));
 
   /* ---------- Splash: take it out of the page once it has slid away ---------- */
   const splash = document.getElementById('splash');
